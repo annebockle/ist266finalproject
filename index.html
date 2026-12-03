@@ -24,7 +24,7 @@
                 <p>Anne Bockle is a 3-semester attending student at Greenville Technical College.</p>
 
             </div>
-            <div id="practiceGrades">
+            <div id="practiceGrades" class="mainBoxes">
                 <h1>IST 220 Practice Names + Grades</h1>
                 <table>
                     <tr>
@@ -82,6 +82,26 @@
                     </tr>
                 </table>
 
+            </div>
+            <div id="form" class="mainBoxes">
+                <h2>Visit Survey</h2>
+                <form method="post">
+                    <fieldset id="info">
+                        <label for="visitName">Visitor Name</label>
+                        <input name="name" id="visitName" type="text">
+
+                        <label for="visitEmail">Visitor Email</label>
+                        <input name="email" id="visitEmail" type="email">
+
+                        <label>Did you enjoy this website experience?</label>
+                        <fieldset class="optGroup">
+                            <label for="eYes">Yes</label>
+                            <input name="enjoyYes" id="eYes" type="radio">
+                            <label for="eNo">No</label>
+                            <input name="enjoyNo" id="eNo" type="radio">
+                        </fieldset>
+                    </fieldset>
+                </form>
             </div>
 
         </div>
