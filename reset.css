@@ -53,6 +53,14 @@ body {
     flex-basis: 30%;
 }
 
+#multimedia {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 5%;
+}
+
 
 /* ================== Main Boxes =================== */
 
@@ -69,6 +77,7 @@ body {
 
 #form {
     text-align: center;
+    padding: 5%;
 }
 
 form {
@@ -76,7 +85,14 @@ form {
     flex-direction: column;
     gap: 10px;
     max-width: 300px;
-    margin: 0 auto;           /* centers the form */
+    margin: 0 auto;
+}
+
+/* ==================== Media ====================== */
+video {
+    width: 20%;
+    margin: 5%;
+    border: 5px solid #224470;
 }
 
 
@@ -84,22 +100,18 @@ form {
 
 @media (min-width: 780px) {
     #column_container {
-        flex-direction: row;
+        display: grid;
+        grid-template-columns: 2fr 6fr 2fr;        /* 30% / 40% / 30% */
+        grid-template-rows: auto 1fr;
+        grid-template-areas:
+            "left  main   right"
+            "left  survey  right"
+            "left  multimedia  right";
     }
 
-    .column {
-        flex: 1;
-    }
-
-    #left {
-        order: 1;
-    }
-
-    #main {
-        order: 2;
-    }
-
-    #right {
-        order: 3;
-    }
+    #left   { grid-area: left; }
+    #main   { grid-area: main; }
+    #right  { grid-area: right; }
+    #survey { grid-area: survey; }
+    #multimedia {grid-area: multimedia;}
 }
