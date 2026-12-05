@@ -5,17 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="reset.css">
     <link rel="stylesheet" href="tables.css">
+    <script src="form.js" defer></script>
     <title>Anne Bockle Project</title>
 </head>
 <body>
     <div id="header">
-        <div class="photoholder" id="startphoto"></div>
+        <img class="photoholder" id="startphoto" src="IMG_0222.png" alt="">
         <div id="text">
             <h1>Anne Bockle</h1>
-            <h4>IST-226-W01</h4>
+            <h2>School Email: YBOCKLAM@MY.GVLTEC.EDU</h2>
         </div>
-        
-        <div class="photoholder" id="endphoto"></div>
+        <img class="photoholder" id="endphoto" src="Illustration20261116.jpg" alt="">
     </div>
     <div id="column_container">
         <div class="column" id="main">
@@ -31,7 +31,6 @@
                         <th>Module Concept</th>
                         <th>Practice Name</th>
                         <th>Completion date</th>
-                        <th>Additional Comments</th>
                     </tr>
                     <tr>
                         <th>Getting Started</th>
@@ -78,7 +77,11 @@
                         <th>Getting Started with Javascript</th>
                         <td>Tulsa's New Year's Bash</td>
                         <td>11/06/2026</td>
-                        <td>Site originally had no working link - Link should be fixed now.</td>
+                    </tr>
+                    <tr>
+                        <th>Exploring Arrays, Loops, and Conditional Statements</th>
+                        <td>The Lyman Hall Theater</td>
+                        <td>11/17/2026</td>
                     </tr>
                 </table>
 
@@ -86,8 +89,10 @@
 
         </div>
         <div class="column side" id="left">
+            <p id="time">Time Since Initial Commit: <br> days 0 hours 0 minutes</p>
+            <hr>
             <p>
-                lorem ipsum dolor sit amet consectetur adipiscing elit facere est dolor provident molestias irure distinctio minim minus dolor sit pariatur et temporibus cum aute amet praesentium voluptatum nobis proident ullamco fugiat et rerum id fugiat temporibus sint animi deserunt ut autem dolor quo et vel in nisi omnis vero incididunt qui fugiat ullamco deserunt autem optio cupidatat minus dolore lorem laborum tempore et ad expedita quis et omnis quo quidem pariatur nostrud ut quibusdam rerum culpa dignissimos dignissimos irure ullamco sint fuga dolor laborum minim
+                lorem ipsum dolor sit amet consectetur adipiscing elit facere est dolor provident molestias irure distinctio minim minus dolor sit pariatur et temporibus cum aute amet praesentium voluptatum nobis proident ullamco fugiat et rerum id fugiat temporibus sint animi deserunt ut autem dolor quo et vel in nisi omnis vero incididunt qui fugiat ullamco deserunt autem optio cupidatat minus dolore lorem laborum tempore et ad expedita quis et omnis quo quidem pariatur nostrud ut
             </p>
         </div>
         <div class="column side" id="right">
@@ -95,46 +100,25 @@
                 Class Links
             </h2>
             <ul>
-                <li>link one</li>
-                <li>link two</li>
-                <li>link three</li>
-                <li>link four</li>
-                <li>link five</li>
-                <li>link six</li>
-                <li>link seven</li>
-                <li>link eight</li>
-                <li>link nine</li>
-                <li>link ten</li>
+                <li><a href="http://ist226annebockle.atwebpages.com/chapter1/ct_start.html">Curbside Thai</a></li>
+                <li><a href="http://ist226annebockle.atwebpages.com/chapter2/tss_home.html">Getting Started with CSS</a></li>
+                <li><a href="http://ist226annebockle.atwebpages.com/chapter3/pc_home.html">Designing a Page Layout</a></li>
+                <li><a href="http://ist226annebockle.atwebpages.com/chapter4/tb_komatsu.html">Graphic Design with CSS</a></li>
+                <li><a href="http://ist226annebockle.atwebpages.com/chapter5/tf_home.html">Designing for the Mobile Web</a></li>
+                <li><a href="http://ist226annebockle.atwebpages.com/chapter6/dlr_evenings.html#">Working with Tables and Columns(Part One)</a></li>
+                <li><a href="http://ist226annebockle.atwebpages.com/chapter6/dlr_lw0414.html#">Working with Tables and Columns(Part Two)</a></li>
+                <li><a href="http://ist226annebockle.atwebpages.com/chapter7/rb_survey.html">Designing a Web Form</a></li>
+                <li><a href="https://annebockle.github.io/cpt230chapter8/">Enahncing A Website with Multimedia</a></li>
+                <li><a href="http://ist226annebockle.atwebpages.com/chapter9/tny_clock.html">Getting Started with Javascript</a></li>
+                <li><a href="http://ist226annebockle.atwebpages.com/chapter10/lht_sept.html">Exploring Arrays, Loops, and Conditional Statements</a></li>
             </ul>
-        </div>
-        <div class="column" id="survey">
-            <div id="form" class="mainBoxes">
-                <h2>Visit Survey</h2>
-                <form method="post">
-                    <fieldset id="info">
-                        <label for="visitName">Visitor Name</label>
-                        <input name="name" id="visitName" type="text">
-
-                        <label for="visitEmail">Visitor Email</label>
-                        <input name="email" id="visitEmail" type="email">
-
-                        <label>Did you enjoy this website experience?</label>
-                        <fieldset class="optGroup">
-                            <label for="eYes">Yes</label>
-                            <input name="enjoyYes" id="eYes" type="radio">
-                            <label for="eNo">No</label>
-                            <input name="enjoyNo" id="eNo" type="radio">
-                        </fieldset>
-                    </fieldset>
-                </form>
-            </div>
         </div>
         <div class="column">
             <div class="mainBoxes" id="multimedia">
                 <h2>Some Lovely Content for you :D</h2>
                 <video controls>
-                    <source src="1106.mp4" type="video/mp4" />
-                    <source src="1106.webm" type="video/webm" />
+                    <source src="1106.mp4" type="video/mp4">
+                    <source src="1106.webm" type="video/webm">
                 </video>
                 <audio autoplay controls loop>
                     <source src="ooheeh.mp3" type="audio/mp3">
@@ -142,7 +126,32 @@
                 </audio>
 
             </div>
-            
+        </div>
+        <div class="column" id="survey">
+            <div id="form" class="mainBoxes">
+                <h2>Visit Survey</h2>
+                <form method="post">
+                    <fieldset id="info">
+                        <label for="visitName">Visitor Name</label>
+                        <input name="name" id="visitName" type="text" required>
+
+                        <label for="visitEmail">Visitor Email</label>
+                        <input name="email" id="visitEmail" type="email" required>
+
+                        <label>Did you enjoy this website experience?</label>
+                        <fieldset class="optGroup">
+                            <label for="eYes">Yes</label>
+                            <input name="enjoy" id="eYes" type="radio">
+                            <label for="eNo">No</label>
+                            <input name="enjoy" id="eNo" type="radio">
+                        </fieldset>
+                        <div id="buttons">
+                            <input type="submit" value="Submit">
+                            <input type="reset" value="Reset">
+                        </div>
+                    </fieldset>
+                </form>
+            </div>
         </div>
     </div>
     <div id="footer">

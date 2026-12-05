@@ -1,8 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Just+Another+Hand&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 /* ===================== Page ===================== */
+
 
 body {
     margin: 0;
     background-color: #1A1F34;
+    background-image: url(pawel-czerwinski-prMn9KINLtI-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
     color: #FDFCFC;
 }
 
@@ -18,6 +25,15 @@ body {
     background-color: #377290;
 }
 
+#header h1 {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+#header h2 {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
 #text {
     text-align: center;
 }
@@ -25,23 +41,91 @@ body {
 .photoholder {
     width: 100px;
     height: 100px;
-    background-color: #FDFCFC;
+    background-color: #377290;
 }
 
+/* =================== images ====================== */
+
+img {
+    border: 5px, solid #224470;
+}
+#startphoto {
+    filter: saturate(.5);
+    transform: rotate(-2deg);
+}
+#endphoto {
+    transform: rotate(2deg);
+}
+
+/* =================== text and list items ======================== */
+p {
+    margin: 5%;
+}
+h1, h2, h3, h4 {
+  font-family: "Just Another Hand", cursive;
+  font-weight: 500;
+  font-style: normal;
+}
+h1 {
+    font-size: 3em;
+    margin-bottom: 0;
+}
+h2 {
+    font-size: 2em;
+}
+h3 {
+    font-size: 1em;
+}
+h4 {
+    font-size: 1em;
+    margin-top: 0;
+}
+p, th, td, label, li, input{
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
+}
+
+ul {
+    list-style:none;
+    padding: 0;
+    margin: 0 0 20px 0;
+}
+li {
+    margin-bottom: 2%;
+}
+
+a {
+    color:#FDFCFC;
+    text-decoration: none;
+}
+a:hover {
+    color: #377290;
+    font-weight: 400;
+}
+
+hr {
+    width: 50%;
+    height: 1px;
+    border: none;
+    background-color: #377290;
+}
 
 /* ==================== Columns ==================== */
 
 #column_container {
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: flex-start;
     align-items: stretch;
 }
 
 .column {
-    margin: .5%;
+    margin: 10px;
     background-color: #182C54;
     text-align: center;
+    border: 5px solid #1A1F34;
 }
 
 #main {
@@ -61,6 +145,13 @@ body {
     padding: 5%;
 }
 
+#left, #right {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
 
 /* ================== Main Boxes =================== */
 
@@ -72,6 +163,14 @@ body {
     border: 5px solid #224470;
 }
 
+/* =================== Table ======================= */
+#practiceGrades {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 5%;
+}
 
 /* ===================== Form ====================== */
 
@@ -84,29 +183,78 @@ form {
     display: flex;
     flex-direction: column;
     gap: 10px;
-    max-width: 300px;
+    width: 90%;
+    max-width: 200px;
     margin: 0 auto;
+}
+
+fieldset {
+    border: 2px solid #224470;
+    min-width: 0;
+}
+
+input[type="text"],
+input[type="email"] {
+    width: 100%;
+    box-sizing: border-box; 
+    font-weight: 400;
+}
+
+.optGroup {
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: center;
+    align-items: center;
+    gap: 5px 10px;
+}
+
+#buttons {
+    margin: 5%;
+}
+#buttons input {
+    border-radius: 10px;
+    background-color: #182C54;
+    color:#FDFCFC;
+    border: none;
+    font-size: 1em;
+    padding: 6px;
+    width: 70px;
+    margin: 3px;
 }
 
 /* ==================== Media ====================== */
 video {
-    width: 20%;
+    width: 50%;
     margin: 5%;
     border: 5px solid #224470;
+}
+
+audio {
+    width: 75%;
 }
 
 
 /* ============ Wide Screens (780px+) ============== */
 
+@media (min-width: 1000px) {
+
+}
 @media (min-width: 780px) {
     #column_container {
         display: grid;
         grid-template-columns: 2fr 6fr 2fr;        /* 30% / 40% / 30% */
-        grid-template-rows: auto 1fr;
+        grid-template-rows: 1fr 1fr;
         grid-template-areas:
             "left  main   right"
-            "left  survey  right"
-            "left  multimedia  right";
+            "survey main multimedia";
+
+        padding: 10px;      /* space around the outside edge */
+        column-gap: 10px;   /* space between columns */
+        row-gap: 0; 
+    }
+
+    .column {
+        margin: 0;
     }
 
     #left   { grid-area: left; }
@@ -114,4 +262,25 @@ video {
     #right  { grid-area: right; }
     #survey { grid-area: survey; }
     #multimedia {grid-area: multimedia;}
+
+    form {
+    max-width: 300px;
+}
+h1 {
+    font-size: 3.5em;
+    margin-bottom: 0;
+}
+h2 {
+    font-size: 2em;
+    margin-top: 0;
+}
+h3 {
+    font-size: 1.5em;
+}
+h4 {
+    font-size: 1.5em;
+    margin-top: 0;
+}
+
+
 }
