@@ -23,6 +23,7 @@ body {
     align-items: center;
     height: 20vh;
     background-color: #377290;
+    text-align: center;
 }
 
 #header h1 {
@@ -30,6 +31,7 @@ body {
     margin-bottom: 0;
 }
 #header h2 {
+    font-size: 1em;
     margin-top: 0;
     margin-bottom: 0;
 }
@@ -39,8 +41,8 @@ body {
 }
 
 .photoholder {
-    width: 100px;
-    height: 100px;
+    width: 75px;
+    height: 75px;
     background-color: #377290;
 }
 
@@ -67,7 +69,7 @@ h1, h2, h3, h4 {
   font-style: normal;
 }
 h1 {
-    font-size: 3em;
+    font-size: 2em;
     margin-bottom: 0;
 }
 h2 {
@@ -85,6 +87,13 @@ p, th, td, label, li, input{
     font-optical-sizing: auto;
     font-weight: 200;
     font-style: normal;
+}
+
+th {
+    font-size: .8em;
+}
+td {
+    font-size: .75em;
 }
 
 ul {
@@ -236,11 +245,8 @@ audio {
 
 /* ============ Wide Screens (780px+) ============== */
 
-@media (min-width: 1000px) {
-
-}
-@media (min-width: 780px) {
-    #column_container {
+@media (min-width: 1050px) {
+        #column_container {
         display: grid;
         grid-template-columns: 2fr 6fr 2fr;        /* 30% / 40% / 30% */
         grid-template-rows: 1fr 1fr;
@@ -266,6 +272,10 @@ audio {
     form {
     max-width: 300px;
 }
+
+}
+@media (min-width: 780px) {
+
 h1 {
     font-size: 3.5em;
     margin-bottom: 0;
@@ -280,6 +290,19 @@ h3 {
 h4 {
     font-size: 1.5em;
     margin-top: 0;
+}
+
+#header h2 {
+    font-size: 2em;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+th {
+    font-size: 16px;
+}
+td {
+    font-size: 16px;
 }
 
 
